@@ -5,7 +5,7 @@
 
 Reproducible code, evaluation tables, vector figures, and completed TRIPOD+AI (2024) checklist accompanying:
 
-> **Y. Dereje, W. Ageru, and T. Bloch**, *"A Prediction-Time-Aware Digital Twin Framework for 30-Day Hospital Readmission Risk Stratification in Type 2 Diabetes Using Explainable Machine Learning,"* Department of AI, Big Data and Data Science, Marwadi University, Rajkot, Gujarat, India, 2026.
+> ** W. Ageru, Y. Dereje, and T. Bloch**, *"A Prediction-Time-Aware Digital Twin Framework for 30-Day Hospital Readmission Risk Stratification in Type 2 Diabetes Using Explainable Machine Learning,"* Department of AI, Big Data and Data Science, Marwadi University, Rajkot, Gujarat, India, 2026.
 
 ## Overview
 
@@ -59,7 +59,7 @@ Released under the [MIT License](LICENSE). If you use this code or appendix, ple
 
 ```bibtex
 @software{dereje_ageru_2026_readmission_dt,
-  author       = {Dereje, Yeabsira and Ageru, Wasihun and Bloch, Tarannum},
+  author       = {Ageru, Wasihun, Dereje, Yeabsira and Bloch, Tarannum},
   title        = {Prediction-Time-Aware Risk Stratification and Patient-State Simulation for 30-Day Diabetic Readmission (v1.0.0)},
   year         = 2026,
   publisher    = {Zenodo},
