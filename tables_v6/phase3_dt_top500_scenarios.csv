@@ -1,0 +1,7 @@
+Scenario,Category,Mean_Base_%,Mean_Sim_%,Mean_Delta_pp,Median_Delta_pp,IQR_pp,Pct_Reduced_%,Pct_Increased_%
+S1: De-prescribe -3 medications,In-stay medication sensitivity,27.59,27.13,-0.46,-0.1,"[-0.99, +0.23]",53.0,35.6
+S2: Normalize documented hyperglycemia (Norm),Glycemic lab sensitivity,27.59,27.02,-0.57,-0.31,"[-1.13, +0.02]",65.2,26.6
+S3: Combined non-disposition bundle (S1 + S2),Joint clinical sensitivity,27.59,26.59,-1.0,-0.76,"[-1.78, +0.00]",74.0,24.6
+S4: Initiate insulin (CONFOUNDED proxy),Confounded observational proxy,27.59,27.73,0.14,0.0,"[+0.00, +0.05]",5.4,28.4
+S5: Discharge home disp_id=1 (CONFOUNDED proxy),Confounded structural proxy,27.59,15.03,-12.56,-14.04,"[-18.64, -4.74]",80.2,2.2
+S2b: Normalize labs (Elevated-only n=67),Targeted glycemic sensitivity,28.61,27.64,-0.97,-0.88,"[-1.65, +0.03]",68.7,29.9

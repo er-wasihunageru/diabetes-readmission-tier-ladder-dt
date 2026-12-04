@@ -1,0 +1,17 @@
+Tier,Features_Mode,N_Cols,Model,OOF_ROC,OOF_PR,Test_ROC,ROC_CI,Test_PR,PR_CI,Brier,ECE_q10,Cal_Slope
+Baseline: LACE,Clinical Score,1,LACE (Logistic Cal.),0.5519,0.1056,0.5454,"[0.5287, 0.5623]",0.1024,"[0.0948, 0.1112]",0.0815,0.0049,0.8437
+Baseline: DischDisp Only,Nominal OHE,21,DischDisp-Only (LR),0.5962,0.1366,0.5892,"[0.5729, 0.6069]",0.137,"[0.1248, 0.1502]",0.08,0.0055,0.9831
+T0: Registration/Admission,All_Tier,17,LightGBM (Tuned+Platt),0.5904,0.1295,0.5844,"[0.5674, 0.6019]",0.1367,"[0.1234, 0.1529]",0.0806,0.0065,1.0007
+T0: Registration/Admission,All_Tier,17,XGBoost (OOF-Platt),0.5912,0.1326,0.5875,"[0.5700, 0.6060]",0.1356,"[0.1226, 0.1511]",0.0806,0.0053,1.0123
+T0: Registration/Admission,All_Tier_NomOHE,38,Calibrated LR (None+Iso),0.5861,0.1309,0.5817,"[0.5648, 0.5988]",0.1334,"[0.1203, 0.1493]",0.0806,0.0062,0.9169
+T1: + Baseline Labs,All_Tier,25,LightGBM (Tuned+Platt),0.5903,0.1303,0.586,"[0.5687, 0.6036]",0.1373,"[0.1236, 0.1538]",0.0806,0.0065,1.0024
+T1: + Baseline Labs,All_Tier,25,XGBoost (OOF-Platt),0.5882,0.1312,0.5883,"[0.5714, 0.6066]",0.136,"[0.1227, 0.1517]",0.0806,0.003,1.031
+T1: + Baseline Labs,All_Tier_NomOHE,46,Calibrated LR (None+Iso),0.5857,0.1304,0.5823,"[0.5649, 0.6004]",0.1332,"[0.1201, 0.1490]",0.0806,0.0038,0.9174
+T2: + In-Stay Course,All_Tier,101,LightGBM (Tuned+Platt),0.6138,0.1386,0.6122,"[0.5949, 0.6289]",0.1439,"[0.1309, 0.1607]",0.0802,0.0052,1.0292
+T2: + In-Stay Course,All_Tier,101,XGBoost (OOF-Platt),0.6135,0.1387,0.6096,"[0.5923, 0.6264]",0.143,"[0.1298, 0.1596]",0.0803,0.0043,1.0123
+T2: + In-Stay Course,All_Tier_NomOHE,122,Calibrated LR (None+Iso),0.6067,0.1359,0.6089,"[0.5929, 0.6257]",0.1392,"[0.1266, 0.1545]",0.0803,0.0057,0.9865
+T2: + In-Stay Course,Indep_Selected,60,LightGBM (Tuned+Platt),0.6122,0.1385,0.6075,"[0.5903, 0.6245]",0.1416,"[0.1283, 0.1580]",0.0803,0.0047,1.0043
+T3: + Discharge-Finalized,All_Tier,108,LightGBM (Tuned+Platt),0.6545,0.171,0.6508,"[0.6348, 0.6678]",0.1852,"[0.1680, 0.2054]",0.0786,0.0073,1.0121
+T3: + Discharge-Finalized,All_Tier,108,XGBoost (OOF-Platt),0.6547,0.1697,0.6516,"[0.6354, 0.6682]",0.1799,"[0.1636, 0.1996]",0.0788,0.0053,1.0185
+T3: + Discharge-Finalized,All_Tier_NomOHE,148,Calibrated LR (None+Iso),0.6464,0.1653,0.6469,"[0.6296, 0.6632]",0.1704,"[0.1552, 0.1880]",0.0791,0.0048,0.9739
+T3: + Discharge-Finalized,Indep_Selected,60,LightGBM (Tuned+Platt),0.6522,0.1704,0.6526,"[0.6368, 0.6689]",0.1865,"[0.1685, 0.2068]",0.0786,0.0086,1.0507

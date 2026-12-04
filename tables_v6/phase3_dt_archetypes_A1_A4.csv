@@ -1,0 +1,5 @@
+Archetype,Encounter_ID,Age,Sex,Race,Prior_Inpat,LOS_d,Meds,Charlson,LACE,A1C,Disch_ID,Actual_30d,T0_Risk_%,T2_Risk_%,T3_Risk_%,Stay_Update_T0_T3_pp,dS1_Depresc_pp,dS2_NormLabs_pp,dS5_Home_Conf_pp
+A1: Chronic High-Utilizer + Non-Home,57679470,[70-80),Male,Caucasian,4,11,29,3,11,NotTested,2,1,27.01,33.96,61.96,34.95,0.34,-0.25,-35.6
+A2: Elderly Polypharmacy + Non-Home,72530760,[70-80),Female,Caucasian,1,11,26,2,7,NotTested,2,1,14.47,21.55,39.8,25.33,0.28,0.39,-23.77
+A3: Acute Hyperglycemia + Home Disch.,122601624,[60-70),Male,Caucasian,0,8,20,2,10,>8,1,1,8.24,10.43,11.35,3.11,-0.96,-0.33,0.0
+A4: Younger First-Adm. (Low-Risk FN),79819368,[30-40),Male,AfricanAmerican,0,8,15,2,7,NotTested,1,1,5.29,7.27,7.62,2.33,1.23,-0.04,0.0

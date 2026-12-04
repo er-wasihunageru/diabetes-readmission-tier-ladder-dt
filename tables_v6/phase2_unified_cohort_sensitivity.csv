@@ -1,0 +1,11 @@
+Cohort_Design,View,N_train,N_test,Unique_Pts_Test,Test_Prev_%,ROC_AUC,ROC_CI_Cluster,PR_AUC,PR_CI_Cluster
+"Primary Strict Index (Order B, N=69,970)",T0 (Registration),55976,13994,13994,8.97,0.5844,"[0.5674, 0.6019]",0.1367,"[0.1234, 0.1529]"
+"Primary Strict Index (Order B, N=69,970)",T2 (In-Stay),55976,13994,13994,8.97,0.6122,"[0.5949, 0.6289]",0.1439,"[0.1309, 0.1607]"
+"Primary Strict Index (Order B, N=69,970)",T3 (Discharge),55976,13994,13994,8.97,0.6508,"[0.6348, 0.6678]",0.1852,"[0.1680, 0.2054]"
+"All First Adm. (DH kept y=0, N=71,515)",T0 (Registration),57212,14303,14303,8.8,0.6081,"[0.5915, 0.6234]",0.1347,"[0.1225, 0.1497]"
+"All First Adm. (DH kept y=0, N=71,515)",T2 (In-Stay),57212,14303,14303,8.8,0.6201,"[0.6042, 0.6367]",0.1446,"[0.1310, 0.1612]"
+"All First Adm. (Composite <30d/DH, N=71,515)",T0 (Registration),57212,14303,14303,10.93,0.6145,"[0.5995, 0.6280]",0.1642,"[0.1527, 0.1794]"
+"All First Adm. (Composite <30d/DH, N=71,515)",T2 (In-Stay),57212,14303,14303,10.93,0.6437,"[0.6292, 0.6573]",0.1862,"[0.1720, 0.2030]"
+"Patient-Grouped All-Enc. (N=99,340; 0 overlap)",T0 (Registration),79567,19773,13998,11.35,0.6293,"[0.6136, 0.6443]",0.2047,"[0.1820, 0.2286]"
+"Patient-Grouped All-Enc. (N=99,340; 0 overlap)",T3 (Discharge),79567,19773,13998,11.35,0.6784,"[0.6647, 0.6911]",0.2446,"[0.2203, 0.2704]"
+"Naive Encounter Split (6,757 shared pts)",T3 (Discharge),79472,19868,17894,11.39,0.6738,"[0.6621, 0.6858]",0.2301,"[0.2144, 0.2481]"

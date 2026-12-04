@@ -1,0 +1,10 @@
+# Raw dataset (download from UCI repository)
+diabetic_data*.csv
+IDS_mapping.csv
+
+# Jupyter & Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+Transition_Stratum,N,e2_Events,Mean_e1_Risk_%,ModOnly_Sim_Delta_pp,ModPlusDisp_Delta_pp,Obs_e2_Model_Delta_pp,Actual_e2_Readm_95CI
+Non-Home (e1) -> Home (e2),416,57,13.0,-0.08,-5.3,-2.63,"13.70% [10.73%, 17.34%]"
+Home (e1) -> Non-Home (e2),488,79,7.91,0.19,4.91,9.61,"16.19% [13.19%, 19.72%]"
+Stable: Home (e1) -> Home (e2),1350,156,7.26,0.04,0.04,3.18,"11.56% [9.96%, 13.37%]"
+Med Reduction (e2 - e1 <= -3 meds),1067,145,10.57,-0.51,-1.05,2.24,"13.59% [11.66%, 15.78%]"
+Med Escalation (e2 - e1 >= +3 meds),1277,163,9.16,0.52,1.04,5.05,"12.76% [11.05%, 14.71%]"
+Insulin Started (No e1 -> On e2),450,72,8.73,0.69,0.99,4.39,"16.00% [12.90%, 19.67%]"
+Remained Insulin-Free (No e1 & e2),1063,121,9.7,0.04,-0.16,3.47,"11.38% [9.61%, 13.43%]"

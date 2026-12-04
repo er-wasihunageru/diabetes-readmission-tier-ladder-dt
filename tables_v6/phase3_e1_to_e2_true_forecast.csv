@@ -1,0 +1,4 @@
+Forecast_Model,N_e2_Test,e2_Prev_%,ROC_y_e2,ROC_CI,PR_y_e2,PR_CI,Brier_y_e2,Corr_with_p_e2,MAE_vs_p_e2_pp
+"1. Persistence Baseline: p_hat(e1) [e1-only, zero e2 info]",3213,13.82,0.5883,"[0.5591, 0.6172]",0.1887,"[0.1646, 0.2195]",0.1197,0.3824,5.71
+"2. Dedicated e1->e2 Forecaster [e1-only, zero e2 info]",3213,13.82,0.5682,"[0.5357, 0.5973]",0.1872,"[0.1641, 0.2173]",0.1177,0.2626,4.85
+3. Contemporaneous e2 Model B: p_hat(e2) [e2 upper bound],3213,13.82,0.6092,"[0.5794, 0.6359]",0.2353,"[0.2033, 0.2715]",0.1156,1.0,0.0
