@@ -1,6 +1,6 @@
 # Prediction-Time-Aware Risk Stratification and Patient-State Simulation for 30-Day Diabetic Readmission
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24826930.svg)](https://doi.org/10.5281/zenodo.24826930)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24826929.svg)](https://doi.org/10.5281/zenodo.24826929)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Reproducible code, evaluation tables, vector figures, and the official 27-item (52 sub-item) TRIPOD+AI (2024) checklist accompanying:
@@ -58,7 +58,7 @@ This repository implements a leakage-audited evaluation pipeline on **69,970 ded
 
 ## Citation & License
 
-Released under the [MIT License](LICENSE). If you use this code or appendix, please cite the permanent Zenodo archive ([10.5281/zenodo.24826930](https://doi.org/10.5281/zenodo.24826930)) and the UCI dataset ([10.24432/C5230J](https://doi.org/10.24432/C5230J)):
+Released under the [MIT License](LICENSE). If you use this code or appendix, please cite the permanent Zenodo archive ([10.5281/zenodo.24826929](https://doi.org/10.5281/zenodo.24826929)) and the UCI dataset ([10.24432/C5230J](https://doi.org/10.24432/C5230J)):
 
 ```bibtex
 @software{ageru_dereje_2026_readmission_dt,
@@ -66,7 +66,7 @@ Released under the [MIT License](LICENSE). If you use this code or appendix, ple
   title        = {Prediction-Time-Aware Risk Stratification and Patient-State Simulation for 30-Day Diabetic Readmission},
   year         = 2026,
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24826930},
-  url          = {https://doi.org/10.5281/zenodo.24826930}
+  doi          = {10.5281/zenodo.24826929},
+  url          = {https://doi.org/10.5281/zenodo.24826929}
 }
 ```
