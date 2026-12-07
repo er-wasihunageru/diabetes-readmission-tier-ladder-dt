@@ -47,14 +47,14 @@ This repository implements a leakage-audited evaluation pipeline on **69,970 ded
 
 | Model / Tier | Test ROC-AUC (95% CI) | Test PR-AUC (95% CI) | Logit Slope | Exact 30% Cap (300/1k) Recall / PPV |
 | :--- | :---: | :---: | :---: | :---: |
-| LACE (van Walraven/Quan, 3 dx) | 0.5449 [0.5294, 0.5612] | 0.0997 [0.0931, 0.1078] | 0.843* | 34.8% / 10.4% |
+| LACE (van Walraven/Quan, 3 dx) | 0.5449 [0.5294, 0.5612] | 0.0997 [0.0931, 0.1078] | 0.726 | 34.8% / 10.4% |
 | DischDisp-Only Baseline | 0.5892 [0.5729, 0.6069] | 0.1370 [0.1248, 0.1502] | 0.983 | 43.3% / 12.9% |
 | T0 Registration LightGBM | 0.5844 [0.5674, 0.6019] | 0.1367 [0.1234, 0.1529] | 1.001 | 40.6% / 12.1% |
 | T2 In-Stay LightGBM | 0.6122 [0.5949, 0.6289] | 0.1439 [0.1309, 0.1607] | 1.029 | 44.1% / 13.2% |
 | T3 Discharge LR (Nom-OHE) | 0.6469 [0.6296, 0.6632] | 0.1704 [0.1552, 0.1880] | 0.974 | 48.4% / 14.5% |
 | **T3 Discharge LightGBM (OOF-Platt)** | **0.6508 [0.6348, 0.6678]** | **0.1852 [0.1680, 0.2054]** | **1.012** | **49.6% / 14.8%** |
 
-*\*Slope shown for Quan-Charlson LACE (3 dx); see `docs/supplement.pdf` for complete audit tables.*
+*\*Primary LACE baseline unified on van Walraven/Quan (3 dx); see `docs/supplement.pdf` for complete audit tables.*
 
 ## Citation & License
 
